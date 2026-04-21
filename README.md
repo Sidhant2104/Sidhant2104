@@ -1,75 +1,44 @@
-# Hi, I'm Sidhant Singh 👋
+# Hello, I'm Sidhant 👋
 
-## 🚀 Java Backend Developer
-
-Java Backend Developer specializing in building scalable and secure REST APIs using Spring Boot.
-Focused on clean code, backend architecture, and real-world problem solving.
+🚀 Full Stack Developer | Java Backend | Spring Boot  
+🎯 Focused on backend systems, REST APIs, and scalable applications  
 
 ---
 
-## 🛠 Tech Stack
+## 💻 Tech Stack
 
-**Backend**
-
-* Java
-* Spring Boot
-* Spring Security
-* Spring Data JPA
-* Hibernate
-
-**API & Architecture**
-
-* REST APIs
-* JWT Authentication
-* Role-Based Access Control (RBAC)
-* Layered Architecture
-* DTO Pattern
-
-**Database**
-
-* MySQL
-* Firebase Firestore
-
-**Tools**
-
-* Git & GitHub
-* Maven
-* Postman
-* Swagger
+**Backend:** Java, Spring Boot, Spring Security, REST APIs  
+**Frontend:** React.js, HTML, CSS, JavaScript  
+**Database:** MySQL, Firebase Firestore  
+**Tools:** Git, Maven, Postman, Swagger  
 
 ---
 
 ## 📌 Projects
 
-### 🔹 E-Commerce Backend
-
-* Built scalable backend with authentication & role-based access
-* Developed 15+ REST APIs using Spring Boot & JWT
-* Integrated MySQL using Spring Data JPA
-
-### 🔹 WhatsApp Chatbot Backend
-
-* Designed backend for real-time chatbot system
-* Processed 100+ messages via REST APIs
-* Used Firebase Firestore for data storage
+### 🔹 E-Commerce Application
+- Full stack app with React + Spring Boot
+- Implemented JWT authentication & role-based access
+- Built 15+ REST APIs
 
 ### 🔹 CivicPulse (Ongoing)
-
-* Citizen issue tracking & escalation system
-* Role-based dashboards (Citizen, Official, Admin)
-* Focus on accountability and workflow management
-
----
-
-## 🌱 Currently
-
-* Preparing for backend placements
-* Practicing DSA daily
-* Learning React
+- Issue tracking & escalation system
+- Role-based dashboards (Citizen, Official, Admin)
+- Backend with Spring Boot + Firebase
 
 ---
 
-## 📫 Connect
+## 📈 Currently Working On
 
-* GitHub: https://github.com/Sidhant2104
-* LinkedIn: www.linkedin.com/in/sidhant2104
+- Open Source Contributions (Checkstyle)
+- DSA (Striver A2Z Sheet)
+- Backend system design
+
+---
+
+## 📫 Contact
+
+- LinkedIn: https://linkedin.com/in/sidhant2104  
+- GitHub: https://github.com/Sidhant2104  
+
+---
